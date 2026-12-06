@@ -1,12 +1,12 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.1.0-dev.1** (`dev`) · **4 patches** across **2 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.1.0-dev.2** (`dev`) · **4 patches** across **2 apps** · back to [README](README.md)
 
 ---
 
 ## BlaBlaCar (com.comuto)
 
-**Supported versions:** `6.38.0`
+**Supported versions:** `6.41.0`
 
 | Patch | Details |
 |---|---|
